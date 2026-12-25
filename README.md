@@ -102,13 +102,9 @@ Created three interactive report pages:
 
 ## Project Structure
 ```text
-## Project Structure
-
 Retail_Sales_Analysis/
 │
 ├── Data/
-│   ├── Sample - Superstore.csv
-│   └── cleaned_superstore.csv
 │
 ├── notebooks/
 │   └── day1_analysis.py
