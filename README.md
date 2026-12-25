@@ -92,12 +92,28 @@ Created three interactive report pages:
 
 ## Project Structure
 ```text
+## Project Structure
+
 Retail_Sales_Analysis/
 │
 ├── Data/
+│   ├── Sample - Superstore.csv
+│   └── cleaned_superstore.csv
+│
 ├── notebooks/
+│   └── day1_analysis.py
+│
 ├── powerbi/
+│   └── retail.pbix
+│
 ├── sql/
+│   └── retail_sales_analysis.sql
+│
+├── dashboard_screenshots/
+│   ├── 01_Sales_Dashboard.png
+│   ├── 02_Product_Analysis.png
+│   └── 03_Customer_Analysis.png
+│
 └── README.md
 ```
 
