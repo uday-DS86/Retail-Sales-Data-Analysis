@@ -105,21 +105,16 @@ Created three interactive report pages:
 Retail_Sales_Analysis/
 │
 ├── Data/
-│
 ├── notebooks/
 │   └── day1_analysis.py
-│
 ├── powerbi/
 │   └── retail.pbix
-│
 ├── sql/
 │   └── retail_sales_analysis.sql
-│
 ├── dashboard_screenshots/
 │   ├── 01_Sales_Dashboard.png
 │   ├── 02_Product_Analysis.png
 │   └── 03_Customer_Analysis.png
-│
 └── README.md
 ```
 
@@ -137,3 +132,4 @@ This project demonstrates practical skills in data cleaning, exploratory data an
 
 ### 3. Customer Analysis Dashboard
 ![Customer Analysis](dashboard_screenshots/03_Customer_Analysis.png)
+
