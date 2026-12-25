@@ -103,3 +103,15 @@ Retail_Sales_Analysis/
 
 ## Conclusion
 This project demonstrates practical skills in data cleaning, exploratory data analysis, SQL querying, business intelligence, and interactive dashboard development using a retail sales dataset.
+
+
+## Power BI Dashboard Screenshots
+
+### 1. Sales Performance Dashboard
+![Sales Dashboard](dashboard_screenshots/01_Sales_Dashboard.png)
+
+### 2. Product Analysis Dashboard
+![Product Analysis](dashboard_screenshots/02_Product_Analysis.png)
+
+### 3. Customer Analysis Dashboard
+![Customer Analysis](dashboard_screenshots/03_Customer_Analysis.png)
