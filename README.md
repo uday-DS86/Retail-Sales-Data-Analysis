@@ -24,6 +24,16 @@ This project analyzes retail sales data to identify business trends, product per
 - Original Columns: 21
 - Final Columns: 26
 
+## Dataset Source
+
+**Dataset:** Sample Superstore
+
+**Original Source:** [Tableau Sample Superstore Dataset](https://community.tableau.com/s/question/0D54T00000CWeX8SAL/sample-superstore-sales-excelxls)
+
+The dataset was obtained through Kaggle, which acknowledges Tableau as the original source. The dataset is not included in this repository.
+
+To run this project, obtain the dataset from an authorized source and place it in the `Data/` folder.
+
 ## Project Workflow
 
 ### 1. Data Cleaning – Python
